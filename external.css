@@ -19,6 +19,7 @@ p{
 
 
 div{
+    box-sizing: Border Box;
       padding: 20px 10px:
       margin: 10 px 20 px 30 px;
       border: 1px solid red;
