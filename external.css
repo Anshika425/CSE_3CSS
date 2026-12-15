@@ -1,26 +1,7 @@
-p{
-    color: aquamarine;
-    background-color: brown;
+.conatiner
 
-
-.CSE_3{
-    color: green;
-
-}
-
-.abes{
-    color:red;
-}
-#ab{
-    color: red;
-    text-align:cente:
-    font-size: 20px
+{
+    display: flex;
 }
 
 
-div{
-    box-sizing: Border Box;
-      padding: 20px 10px:
-      margin: 10 px 20 px 30 px;
-      border: 1px solid red;
-}
